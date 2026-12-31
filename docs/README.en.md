@@ -6,7 +6,7 @@ Hide the Mac menu bar icons you rarely use. Hover over the four-square button to
 
 [Download v2.1.1 for Apple silicon](https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-2.1.1-macOS-arm64.zip) · [All releases](https://github.com/tzrj0/ShouYiShou/releases) · [中文](../README.md)
 
-<p align="center"><img src="macos-hover.png" width="664" alt="The hover panel on macOS Tahoe with eight hidden app icons and names"></p>
+<p align="center"><img src="hover-original.png" width="664" alt="The hover panel on macOS Tahoe with eight hidden app icons and names"></p>
 
 ## Get started
 

@@ -14,8 +14,8 @@
 - 隐藏后，macOS 可能不再提供该图标的实时画面。优先显示同一次运行期间的图标快照，未读数可能过时。没有快照时显示应用图标。
 
 <p align="center">
-  <img src="macos-hover.png" width="664" alt="悬停在 ChatGPT Dot 上，浮窗内共有 8 个已隐藏图标">
-  <br><sub>在这台 Mac 上，前六项有菜单栏快照，后两项使用应用图标。</sub>
+  <img src="hover-original.png" width="664" alt="悬停在 ChatGPT Dot 上，浮窗内共有 8 个已隐藏图标">
+  <br><sub>8 个图标都使用菜单栏原图。Telegram 和微信的数字来自最近一次快照。</sub>
 </p>
 
 ## 查看与隐藏

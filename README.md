@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/macos-hover.png" width="664" alt="悬停时展开隐藏图标，图标下方显示应用名称">
+  <img src="docs/hover-original.png" width="664" alt="悬停时展开隐藏图标，图标下方显示应用名称">
 </p>
 
 ## 第一次使用
