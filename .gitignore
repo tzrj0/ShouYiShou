@@ -1,0 +1,13 @@
+.DS_Store
+/build/
+/.build/
+/DerivedData/
+*.app/
+*.dSYM/
+*.zip
+*.xcuserstate
+xcuserdata/
+Icon/AppIcon.iconset/
+Icon/AppIcon.png
+MenuIcons-*.plist
+session.plist
