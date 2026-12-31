@@ -6,7 +6,7 @@ Hide the Mac menu bar icons you rarely use. Hover over the four-square button to
 
 [Download v2.1.1 for Apple silicon](https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-2.1.1-macOS-arm64.zip) · [All releases](https://github.com/tzrj0/ShouYiShou/releases) · [中文](../README.md)
 
-<p align="center"><img src="hover.png" width="482" alt="The hover panel with six sample app icons and names"></p>
+<p align="center"><img src="macos-hover.png" width="664" alt="The hover panel on macOS Tahoe with eight hidden app icons and names"></p>
 
 ## Get started
 
@@ -17,7 +17,7 @@ The app has a Simplified Chinese interface and targets macOS Tahoe 26. The Apple
 3. Hover over the four-square button to view hidden icons. Click an icon to open its app. Right-click and select **恢复到菜单栏** to restore it.
 4. Click the four-square button to manage apps. Use ⌘F to search or select **固定图标栏** for a persistent, draggable strip.
 
-<p align="center"><img src="overview.png" width="730" alt="The menu bar overview with sample data"></p>
+<p align="center"><img src="macos-overview.png" width="730" alt="The menu bar overview on macOS Tahoe with twelve apps and eight hidden icons"></p>
 
 ## Permissions and settings
 

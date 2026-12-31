@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/hover.png" width="482" alt="悬停时展开隐藏图标，图标下方显示应用名称">
+  <img src="docs/macos-hover.png" width="664" alt="悬停时展开隐藏图标，图标下方显示应用名称">
 </p>
 
 ## 第一次使用
@@ -23,8 +23,8 @@
 3. 把鼠标停在菜单栏右上角的**四格按钮**上。移入浮窗可点按图标，移开自动收起。右键点图标可选「恢复到菜单栏」。
 
 <p align="center">
-  <img src="docs/overview.png" width="730" alt="菜单栏全览。每个应用都有独立的状态说明和显示开关。">
-  <br><sub>两张预览图都使用演示数据。</sub>
+  <img src="docs/macos-overview.png" width="730" alt="菜单栏全览。当前 12 个应用，8 个图标已隐藏。">
+  <br><sub>macOS Tahoe 26.5.1 实机截图。上方浮窗展示了这里隐藏的 8 个图标。</sub>
 </p>
 
 ## 菜单栏放不下时
