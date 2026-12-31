@@ -6,7 +6,15 @@ Hide the Mac menu bar icons you rarely use. Hover over the four-square button to
 
 [Download v2.1.1 for Apple silicon](https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-2.1.1-macOS-arm64.zip) · [All releases](https://github.com/tzrj0/ShouYiShou/releases) · [中文](../README.md)
 
-<p align="center"><img src="hover-original.png" width="664" alt="The hover panel on macOS Tahoe with eight hidden app icons and names"></p>
+<p align="center">
+  <a href="https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-demo.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="hover-original.png">
+      <img src="demo.webp" width="820" alt="Click the eye to hide Claude, hover to reveal the hidden icons, move away to dismiss, then right-click to restore Claude.">
+    </picture>
+  </a>
+  <br><sub>15-second animated demo in Chinese · <a href="https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-demo.mp4">Download MP4 (1080p, 60 fps, 3.8 MB)</a></sub>
+</p>
 
 ## Get started
 
@@ -18,6 +26,8 @@ The app has a Simplified Chinese interface and targets macOS Tahoe 26. The Apple
 4. Click the four-square button to manage apps. Use ⌘F to search or select **固定图标栏** for a persistent, draggable strip.
 
 <p align="center"><img src="macos-overview.png" width="730" alt="The menu bar overview on macOS Tahoe with twelve apps and eight hidden icons"></p>
+
+<p align="center"><img src="hover-original.png" width="664" alt="The hover panel on macOS Tahoe with eight hidden app icons and names"></p>
 
 ## Permissions and settings
 

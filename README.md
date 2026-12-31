@@ -11,7 +11,13 @@
 </p>
 
 <p align="center">
-  <img src="docs/hover-original.png" width="664" alt="悬停时展开隐藏图标，图标下方显示应用名称">
+  <a href="https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-demo.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="docs/hover-original.png">
+      <img src="docs/demo.webp" width="820" alt="点眼睛隐藏 Claude，悬停四格按钮查看图标，移开收起，右键将 Claude 恢复到菜单栏">
+    </picture>
+  </a>
+  <br><sub>15 秒动画演示 · <a href="https://github.com/tzrj0/ShouYiShou/releases/download/v2.1.1/ShouYiShou-demo.mp4">下载高清 MP4 (1080p, 60 fps, 3.8 MB)</a></sub>
 </p>
 
 ## 第一次使用
@@ -24,10 +30,14 @@
 
 <p align="center">
   <img src="docs/macos-overview.png" width="730" alt="菜单栏全览。当前 12 个应用，8 个图标已隐藏。">
-  <br><sub>macOS Tahoe 26.5.1 实机截图。上方浮窗展示了这里隐藏的 8 个图标。</sub>
+  <br><sub>macOS Tahoe 26.5.1 实机截图。12 个应用中，8 个图标已隐藏。</sub>
 </p>
 
 ## 菜单栏放不下时
+
+<p align="center">
+  <img src="docs/hover-original.png" width="664" alt="悬停时展开隐藏图标，图标下方显示应用名称">
+</p>
 
 - **悬停浮窗**会把已隐藏的图标和确认放不下的图标分组。只想看自己隐藏的项目，可以在齿轮设置里关闭「悬停时也显示放不下的图标」。
 - 需要频繁切换应用时，点**「固定图标栏」**可以常驻一条可移动的图标栏。你也可以选择只补齐放不下的图标。
